@@ -1,0 +1,816 @@
+
+=== RECOGNIZE CALLED ===
+Data received
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Maria Rodriguez, type: <class 'str'>
+Error with Maria Rodriguez: Expecting value: line 1 column 1 (char 0)
+Processing Robert Miller, type: <class 'str'>
+Error with Robert Miller: Expecting value: line 1 column 1 (char 0)
+Processing Lisa Garcia, type: <class 'str'>
+Error with Lisa Garcia: Expecting value: line 1 column 1 (char 0)
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Maria Rodriguez, type: <class 'str'>
+Error with Maria Rodriguez: Expecting value: line 1 column 1 (char 0)
+Processing Robert Miller, type: <class 'str'>
+Error with Robert Miller: Expecting value: line 1 column 1 (char 0)
+Processing Lisa Garcia, type: <class 'str'>
+Lisa Garcia: distance = 3413.3177408498027
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Maria Rodriguez, type: <class 'str'>
+Error with Maria Rodriguez: Expecting value: line 1 column 1 (char 0)
+Processing Robert Miller, type: <class 'str'>
+Error with Robert Miller: Expecting value: line 1 column 1 (char 0)
+Processing Lisa Garcia, type: <class 'str'>
+Lisa Garcia: distance = 5099.386923935072
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Maria Rodriguez, type: <class 'str'>
+Error with Maria Rodriguez: Expecting value: line 1 column 1 (char 0)
+Processing Robert Miller, type: <class 'str'>
+Error with Robert Miller: Expecting value: line 1 column 1 (char 0)
+Processing Lisa Garcia, type: <class 'str'>
+Lisa Garcia: distance = 2995.707095161341
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Maria Rodriguez, type: <class 'str'>
+Error with Maria Rodriguez: Expecting value: line 1 column 1 (char 0)
+Processing Robert Miller, type: <class 'str'>
+Error with Robert Miller: Expecting value: line 1 column 1 (char 0)
+Processing Lisa Garcia, type: <class 'str'>
+Lisa Garcia: distance = 4080.7425794823175
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Maria Rodriguez, type: <class 'str'>
+Error with Maria Rodriguez: Expecting value: line 1 column 1 (char 0)
+Processing Robert Miller, type: <class 'str'>
+Error with Robert Miller: Expecting value: line 1 column 1 (char 0)
+Processing Lisa Garcia, type: <class 'str'>
+Lisa Garcia: distance = 3614.2306235214155
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Maria Rodriguez, type: <class 'str'>
+Error with Maria Rodriguez: Expecting value: line 1 column 1 (char 0)
+Processing Robert Miller, type: <class 'str'>
+Error with Robert Miller: Expecting value: line 1 column 1 (char 0)
+Processing Lisa Garcia, type: <class 'str'>
+Lisa Garcia: distance = 5689.157143197927
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Maria Rodriguez, type: <class 'str'>
+Error with Maria Rodriguez: Expecting value: line 1 column 1 (char 0)
+Processing Robert Miller, type: <class 'str'>
+Error with Robert Miller: Expecting value: line 1 column 1 (char 0)
+Processing Lisa Garcia, type: <class 'str'>
+Lisa Garcia: distance = 5923.679346487283
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Maria Rodriguez, type: <class 'str'>
+Error with Maria Rodriguez: Expecting value: line 1 column 1 (char 0)
+Processing Robert Miller, type: <class 'str'>
+Error with Robert Miller: Expecting value: line 1 column 1 (char 0)
+Processing Lisa Garcia, type: <class 'str'>
+Lisa Garcia: distance = 5714.062040265227
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Maria Rodriguez, type: <class 'str'>
+Error with Maria Rodriguez: Expecting value: line 1 column 1 (char 0)
+Processing Robert Miller, type: <class 'str'>
+Error with Robert Miller: Expecting value: line 1 column 1 (char 0)
+Processing Lisa Garcia, type: <class 'str'>
+Lisa Garcia: distance = 5562.800014381247
+
+Attendance log requested for: emp008
+Found 2 records
+
+Attendance log requested for: emp008
+Found 2 records
+
+Attendance log requested for: emp008
+Found 2 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Maria Rodriguez, type: <class 'str'>
+Error with Maria Rodriguez: Expecting value: line 1 column 1 (char 0)
+Processing Robert Miller, type: <class 'str'>
+Error with Robert Miller: Expecting value: line 1 column 1 (char 0)
+Processing Lisa Garcia, type: <class 'str'>
+Lisa Garcia: distance = 5040.632202412709
+
+Attendance log requested for: emp008
+Found 2 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Maria Rodriguez, type: <class 'str'>
+Error with Maria Rodriguez: Expecting value: line 1 column 1 (char 0)
+Processing Robert Miller, type: <class 'str'>
+Error with Robert Miller: Expecting value: line 1 column 1 (char 0)
+Processing Lisa Garcia, type: <class 'str'>
+Lisa Garcia: distance = 6269.467361746131
+
+Attendance log requested for: emp008
+Found 3 records
+
+Attendance log requested for: emp008
+Found 3 records
+
+Attendance log requested for: emp008
+Found 3 records
+
+Attendance log requested for: emp008
+Found 3 records
+
+Attendance log requested for: emp008
+Found 3 records
+
+Attendance log requested for: emp008
+Found 3 records
+
+Attendance log requested for: emp008
+Found 3 records
+
+Attendance log requested for: emp008
+Found 3 records
+
+Attendance log requested for: emp008
+Found 3 records
+
+Attendance log requested for: emp008
+Found 3 records
+
+Attendance log requested for: emp007
+Found 0 records
+
+Attendance log requested for: emp008
+Found 3 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Maria Rodriguez, type: <class 'str'>
+Error with Maria Rodriguez: Expecting value: line 1 column 1 (char 0)
+Processing Robert Miller, type: <class 'str'>
+Error with Robert Miller: Expecting value: line 1 column 1 (char 0)
+Processing Lisa Garcia, type: <class 'str'>
+Lisa Garcia: distance = 4015.7905821892655
+
+Attendance log requested for: emp008
+Found 4 records
+
+Attendance log requested for: emp008
+Found 0 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: Expecting value: line 1 column 1 (char 0)
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: Expecting value: line 1 column 1 (char 0)
+Processing Anjali Bhosale, type: <class 'str'>
+Anjali Bhosale: distance = 2446.6801997809193
+
+Attendance log requested for: emp008
+Found 0 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: Expecting value: line 1 column 1 (char 0)
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: Expecting value: line 1 column 1 (char 0)
+Processing Anjali Bhosale, type: <class 'str'>
+Anjali Bhosale: distance = 2292.4604685795566
+
+Attendance log requested for: emp008
+Found 0 records
+
+Attendance log requested for: emp008
+Found 0 records
+
+Attendance log requested for: emp010
+Found 0 records
+
+Attendance log requested for: emp010
+Found 0 records
+
+Attendance log requested for: emp010
+Found 0 records
+
+Attendance log requested for: emp001
+Found 0 records
+
+Attendance log requested for: emp001
+Found 0 records
+
+Attendance log requested for: EMP001
+Found 0 records
+
+Attendance log requested for: EMP001
+Found 0 records
+
+Attendance log requested for: EMP001
+Found 0 records
+
+Attendance log requested for: EMP001
+Found 0 records
+
+Attendance log requested for: EMP001
+Found 0 records
+
+Attendance log requested for: EMP001
+Found 0 records
+
+Attendance log requested for: EMP001
+Found 0 records
+
+Attendance log requested for: EMP001
+Found 0 records
+
+Attendance log requested for: EMP001
+Found 0 records
+
+Attendance log requested for: EMP002
+Found 0 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: Expecting value: line 1 column 1 (char 0)
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: Expecting value: line 1 column 1 (char 0)
+Processing Anjali Bhosale, type: <class 'str'>
+Anjali Bhosale: distance = 6202.9192321035425
+
+Attendance log requested for: EMP002
+Found 0 records
+
+Attendance log requested for: EMP002
+Found 0 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: Expecting value: line 1 column 1 (char 0)
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: Expecting value: line 1 column 1 (char 0)
+Processing Anjali Bhosale, type: <class 'str'>
+Anjali Bhosale: distance = 6387.6307031637325
+
+Attendance log requested for: EMP002
+Found 0 records
+
+Attendance log requested for: EMP002
+Found 0 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 3 users
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: Expecting value: line 1 column 1 (char 0)
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: Expecting value: line 1 column 1 (char 0)
+Processing Anjali Bhosale, type: <class 'str'>
+Anjali Bhosale: distance = 3622.6509630379796
+
+Attendance log requested for: EMP002
+Found 0 records
+
+Attendance log requested for: EMP002
+Found 0 records
+
+Attendance log requested for: EMP002
+Found 0 records
+
+=== RECOGNIZE CALLED ===
+Data received
+
+Attendance log requested for: EMP002
+Found 0 records
+
+=== RECOGNIZE CALLED ===
+Data received
+
+Attendance log requested for: ADMIN001
+Found 0 records
+
+Attendance log requested for: EMP002
+Found 0 records
+
+=== RECOGNIZE CALLED ===
+Data received
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 4 users
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: Expecting value: line 1 column 1 (char 0)
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: Expecting value: line 1 column 1 (char 0)
+Processing Anjali Bhosale, type: <class 'str'>
+Anjali Bhosale: distance = 3859.365880556027
+Processing Priya Deshmukh, type: <class 'str'>
+Priya Deshmukh: distance = 5319.795766756464
+
+Attendance log requested for: EMP002
+Found 0 records
+
+Attendance log requested for: EMP002
+Found 0 records
+
+Attendance log requested for: EMP002
+Found 0 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 4 users
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: Expecting value: line 1 column 1 (char 0)
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: Expecting value: line 1 column 1 (char 0)
+Processing Anjali Bhosale, type: <class 'str'>
+Anjali Bhosale: distance = 3910.7336907542044
+Processing Priya Deshmukh, type: <class 'str'>
+Priya Deshmukh: distance = 4787.506449081819
+
+=== RECOGNIZE CALLED ===
+Data received
+
+Attendance log requested for: EMP002
+Features extracted: 10000
+Found 0 records
+Found 4 users
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: Expecting value: line 1 column 1 (char 0)
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: Expecting value: line 1 column 1 (char 0)
+Processing Anjali Bhosale, type: <class 'str'>
+Anjali Bhosale: distance = 4483.450791522084
+Processing Priya Deshmukh, type: <class 'str'>
+Priya Deshmukh: distance = 3181.5519797733937
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+
+Attendance log requested for: EMP002
+Found 4 users
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: Expecting value: line 1 column 1 (char 0)
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: Expecting value: line 1 column 1 (char 0)
+Processing Anjali Bhosale, type: <class 'str'>
+Anjali Bhosale: distance = 5465.458992619009
+Processing Priya Deshmukh, type: <class 'str'>
+Priya Deshmukh: distance = 4290.101397403097
+Found 0 records
+
+Attendance log requested for: EMP002
+Found 0 records
+
+Attendance log requested for: EMP002
+Found 0 records
+
+Attendance log requested for: EMP002
+Found 0 records
+
+=== RECOGNIZE CALLED ===
+Data received
+
+=== RECOGNIZE CALLED ===
+Data received
+
+Attendance log requested for: EMP002
+Found 0 records
+
+=== RECOGNIZE CALLED ===
+Data received
+
+=== RECOGNIZE CALLED ===
+Data received
+
+=== RECOGNIZE CALLED ===
+Data received
+
+Attendance log requested for: ADMIN001
+Found 0 records
+
+=== RECOGNIZE CALLED ===
+Data received
+
+Attendance log requested for: priya.deshmukh@company.com
+Found 1 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 4 users
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: Expecting value: line 1 column 1 (char 0)
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: Expecting value: line 1 column 1 (char 0)
+Processing Anjali Bhosale, type: <class 'str'>
+Anjali Bhosale: distance = 5663.994615110435
+Processing Priya Deshmukh, type: <class 'str'>
+Priya Deshmukh: distance = 3916.907836546579
+
+Attendance log requested for: priya.deshmukh@company.com
+Found 2 records
+
+Attendance log requested for: priya.deshmukh@company.com
+Found 2 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 4 users
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: Expecting value: line 1 column 1 (char 0)
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: Expecting value: line 1 column 1 (char 0)
+Processing Anjali Bhosale, type: <class 'str'>
+Anjali Bhosale: distance = 4992.347543991704
+Processing Priya Deshmukh, type: <class 'str'>
+Priya Deshmukh: distance = 5683.383675241361
+
+Attendance log requested for: priya.deshmukh@company.com
+Found 2 records
+
+Attendance log requested for: vaishali.rane@company.com
+Found 0 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 5 users
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: Expecting value: line 1 column 1 (char 0)
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: Expecting value: line 1 column 1 (char 0)
+Processing Anjali Bhosale, type: <class 'str'>
+Anjali Bhosale: distance = 5728.081179592343
+Processing Priya Deshmukh, type: <class 'str'>
+Priya Deshmukh: distance = 7439.810884693239
+Processing Rupali Salunkhe, type: <class 'str'>
+Rupali Salunkhe: distance = 5492.668932313325
+
+Attendance log requested for: vaishali.rane@company.com
+Found 0 records
+
+Attendance log requested for: vaishali.rane@company.com
+Found 0 records
+
+Attendance log requested for: priya.deshmukh@company.com
+Found 2 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 11 users
+Processing Aditya Deshpande, type: <class 'str'>
+Error with Aditya Deshpande: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Ganesh Kamble, type: <class 'str'>
+Error with Ganesh Kamble: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sachin Mane, type: <class 'str'>
+Error with Sachin Mane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Vaishali Rane, type: <class 'str'>
+Error with Vaishali Rane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Mahesh Chavan, type: <class 'str'>
+Error with Mahesh Chavan: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sanjay More, type: <class 'str'>
+Error with Sanjay More: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Anjali Bhosale, type: <class 'str'>
+Error with Anjali Bhosale: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Rupali Salunkhe, type: <class 'str'>
+Error with Rupali Salunkhe: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Priya Deshmukh, type: <class 'str'>
+Priya Deshmukh: distance = 3194.900624432629
+
+Attendance log requested for: priya.deshmukh@company.com
+Found 3 records
+
+Attendance log requested for: priya.deshmukh@company.com
+Found 3 records
+
+Attendance log requested for: priya.deshmukh@company.com
+Found 3 records
+
+Attendance log requested for: rupali.salunkhe@company.com
+Found 1 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 11 users
+Processing Aditya Deshpande, type: <class 'str'>
+Error with Aditya Deshpande: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Ganesh Kamble, type: <class 'str'>
+Error with Ganesh Kamble: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sachin Mane, type: <class 'str'>
+Error with Sachin Mane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Vaishali Rane, type: <class 'str'>
+Error with Vaishali Rane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Mahesh Chavan, type: <class 'str'>
+Error with Mahesh Chavan: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sanjay More, type: <class 'str'>
+Error with Sanjay More: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Anjali Bhosale, type: <class 'str'>
+Error with Anjali Bhosale: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Rupali Salunkhe, type: <class 'str'>
+Error with Rupali Salunkhe: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Priya Deshmukh, type: <class 'str'>
+Priya Deshmukh: distance = 3760.785822138772
+
+Attendance log requested for: rupali.salunkhe@company.com
+Found 1 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 11 users
+Processing Aditya Deshpande, type: <class 'str'>
+Error with Aditya Deshpande: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Ganesh Kamble, type: <class 'str'>
+Error with Ganesh Kamble: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sachin Mane, type: <class 'str'>
+Error with Sachin Mane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Vaishali Rane, type: <class 'str'>
+Error with Vaishali Rane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Mahesh Chavan, type: <class 'str'>
+Error with Mahesh Chavan: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sanjay More, type: <class 'str'>
+Error with Sanjay More: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Anjali Bhosale, type: <class 'str'>
+Error with Anjali Bhosale: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Rupali Salunkhe, type: <class 'str'>
+Error with Rupali Salunkhe: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Priya Deshmukh, type: <class 'str'>
+Priya Deshmukh: distance = 5372.540646658711
+
+Attendance log requested for: rupali.salunkhe@company.com
+Found 1 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 11 users
+Processing Aditya Deshpande, type: <class 'str'>
+Error with Aditya Deshpande: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Ganesh Kamble, type: <class 'str'>
+Error with Ganesh Kamble: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sachin Mane, type: <class 'str'>
+Error with Sachin Mane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Vaishali Rane, type: <class 'str'>
+Error with Vaishali Rane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Mahesh Chavan, type: <class 'str'>
+Error with Mahesh Chavan: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sanjay More, type: <class 'str'>
+Error with Sanjay More: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Anjali Bhosale, type: <class 'str'>
+Error with Anjali Bhosale: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Rupali Salunkhe, type: <class 'str'>
+Error with Rupali Salunkhe: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Priya Deshmukh, type: <class 'str'>
+Priya Deshmukh: distance = 5467.954096369134
+
+Attendance log requested for: rupali.salunkhe@company.com
+Found 1 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 11 users
+Processing Aditya Deshpande, type: <class 'str'>
+Error with Aditya Deshpande: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Ganesh Kamble, type: <class 'str'>
+Error with Ganesh Kamble: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sachin Mane, type: <class 'str'>
+Error with Sachin Mane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Vaishali Rane, type: <class 'str'>
+Error with Vaishali Rane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Mahesh Chavan, type: <class 'str'>
+Error with Mahesh Chavan: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sanjay More, type: <class 'str'>
+Error with Sanjay More: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Anjali Bhosale, type: <class 'str'>
+Error with Anjali Bhosale: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Rupali Salunkhe, type: <class 'str'>
+Error with Rupali Salunkhe: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Priya Deshmukh, type: <class 'str'>
+Priya Deshmukh: distance = 5808.78920257914
+
+Attendance log requested for: rupali.salunkhe@company.com
+Found 1 records
+
+Attendance log requested for: rupali.salunkhe@company.com
+Found 1 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 11 users
+Processing Aditya Deshpande, type: <class 'str'>
+Error with Aditya Deshpande: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Ganesh Kamble, type: <class 'str'>
+Error with Ganesh Kamble: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sachin Mane, type: <class 'str'>
+Error with Sachin Mane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Vaishali Rane, type: <class 'str'>
+Error with Vaishali Rane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Mahesh Chavan, type: <class 'str'>
+Error with Mahesh Chavan: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sanjay More, type: <class 'str'>
+Error with Sanjay More: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Anjali Bhosale, type: <class 'str'>
+Error with Anjali Bhosale: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Rupali Salunkhe, type: <class 'str'>
+Error with Rupali Salunkhe: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Priya Deshmukh, type: <class 'str'>
+Priya Deshmukh: distance = 4431.863377858122
+
+Attendance log requested for: rupali.salunkhe@company.com
+Found 1 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 11 users
+Processing Aditya Deshpande, type: <class 'str'>
+Error with Aditya Deshpande: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Ganesh Kamble, type: <class 'str'>
+Error with Ganesh Kamble: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sachin Mane, type: <class 'str'>
+Error with Sachin Mane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Vaishali Rane, type: <class 'str'>
+Error with Vaishali Rane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Mahesh Chavan, type: <class 'str'>
+Error with Mahesh Chavan: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sanjay More, type: <class 'str'>
+Error with Sanjay More: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Anjali Bhosale, type: <class 'str'>
+Error with Anjali Bhosale: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Rupali Salunkhe, type: <class 'str'>
+Error with Rupali Salunkhe: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Priya Deshmukh, type: <class 'str'>
+Priya Deshmukh: distance = 4816.459695668594
+
+Attendance log requested for: rupali.salunkhe@company.com
+Found 1 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 11 users
+Processing Aditya Deshpande, type: <class 'str'>
+Error with Aditya Deshpande: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Ganesh Kamble, type: <class 'str'>
+Error with Ganesh Kamble: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sachin Mane, type: <class 'str'>
+Error with Sachin Mane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Vaishali Rane, type: <class 'str'>
+Error with Vaishali Rane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Mahesh Chavan, type: <class 'str'>
+Error with Mahesh Chavan: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sanjay More, type: <class 'str'>
+Error with Sanjay More: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Anjali Bhosale, type: <class 'str'>
+Error with Anjali Bhosale: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Rupali Salunkhe, type: <class 'str'>
+Error with Rupali Salunkhe: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Priya Deshmukh, type: <class 'str'>
+Priya Deshmukh: distance = 4936.537450480853
+
+Attendance log requested for: rupali.salunkhe@company.com
+Found 1 records
+
+=== RECOGNIZE CALLED ===
+Data received
+Features extracted: 10000
+Found 11 users
+Processing Aditya Deshpande, type: <class 'str'>
+Error with Aditya Deshpande: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Ganesh Kamble, type: <class 'str'>
+Error with Ganesh Kamble: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sachin Mane, type: <class 'str'>
+Error with Sachin Mane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Vaishali Rane, type: <class 'str'>
+Error with Vaishali Rane: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Mahesh Chavan, type: <class 'str'>
+Error with Mahesh Chavan: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Swati Nikam, type: <class 'str'>
+Error with Swati Nikam: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Sanjay More, type: <class 'str'>
+Error with Sanjay More: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Kavita Gaikwad, type: <class 'str'>
+Error with Kavita Gaikwad: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Anjali Bhosale, type: <class 'str'>
+Error with Anjali Bhosale: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Rupali Salunkhe, type: <class 'str'>
+Error with Rupali Salunkhe: operands could not be broadcast together with shapes (0,) (10000,) 
+Processing Priya Deshmukh, type: <class 'str'>
+Priya Deshmukh: distance = 5583.072003834448
+
+Attendance log requested for: rupali.salunkhe@company.com
+Found 1 records
+
+Attendance log requested for: rupali.salunkhe@company.com
+Found 1 records
+
+=== RECOGNIZE CALLED ===
+logged_in_email: rupali.salunkhe@company.com
+valid users with face data: 0
+
+Attendance log requested for: aditya.deshpande@company.com
+Found 0 records
+
+=== RECOGNIZE CALLED ===
+
+Attendance log requested for: ADMIN001
+Found 0 records
+
+Attendance log requested for: aditya.deshpande@company.com
+Found 0 records
+
+Attendance log requested for: aditya.deshpande@company.com
+Found 0 records

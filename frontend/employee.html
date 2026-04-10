@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Dashboard - Office Attendance</title>
+    <link rel="stylesheet" href="employee.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="profile">
+            <h3 id="userName">Employee</h3>
+            <p id="employeeId" style="font-size: 12px; color: #888;"></p>
+        </div>
+
+        <ul>
+            <li class="active" onclick="showSection('dashboard')">Dashboard</li>
+            <li onclick="showSection('attendance-log')">Attendance Log</li>
+            <li onclick="showSection('salary')">Salary Details</li>
+            <li onclick="showSection('leave')">Leave Requests</li>
+            <li>Profile Settings</li>
+            <li onclick="logout()" style="color: #f44336; margin-top: 20px;">Logout</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <!-- Dashboard Section -->
+        <div id="dashboard-section" class="section active">
+            <h1 id="welcomeMessage">Employee Dashboard</h1>
+            
+            <!-- Today's Status Card -->
+            <div class="status-card">
+                <h2>Today's Status</h2>
+                <div id="todayStatus" class="status-content">
+                    <p>Loading...</p>
+                </div>
+            </div>
+
+            <!-- Face Check-in -->
+            <div class="face-checkin">
+                <h2>Face Check-In/Out</h2>
+                <p class="status">Status: <span id="statusText">Not Checked In</span></p>
+
+                <div class="camera-box" id="cameraBox" style="display:none;">
+                    <video id="video" autoplay></video>
+                    <canvas id="canvas" style="display:none;"></canvas>
+                </div>
+
+                <button onclick="startScan()" class="scan-btn" id="scanBtn">Start Face Scan</button>
+            </div>
+
+            <!-- Monthly Summary Card -->
+            <div class="summary-card">
+                <h2>Monthly Attendance Summary</h2>
+                <div id="monthlySummary" class="summary-content">
+                    <p>Loading...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Attendance Log Section -->
+        <div id="attendance-log-section" class="section">
+            <h1>Attendance Log</h1>
+            <div class="attendance-table">
+                <table id="attendanceTable">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Employee Name</th>
+                            <th>Check-In</th>
+                            <th>Check-Out</th>
+                            <th>Working Hours</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="attendanceBody">
+                        <tr>
+                            <td colspan="6" style="text-align:center;">Loading...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Salary Section -->
+        <div id="salary-section" class="section">
+            <h1>Salary Details</h1>
+            
+            <div class="salary-controls">
+                <label>Select Month:</label>
+                <select id="salaryMonth">
+                    <option value="1">January</option>
+                    <option value="2">February</option>
+                    <option value="3">March</option>
+                    <option value="4">April</option>
+                    <option value="5">May</option>
+                    <option value="6">June</option>
+                    <option value="7">July</option>
+                    <option value="8">August</option>
+                    <option value="9">September</option>
+                    <option value="10">October</option>
+                    <option value="11">November</option>
+                    <option value="12">December</option>
+                </select>
+                <select id="salaryYear">
+                    <!-- Will be populated by JS -->
+                </select>
+                <button onclick="loadSalaryDetails()" class="btn-primary">Load Salary</button>
+            </div>
+
+            <div class="salary-breakdown" id="salaryBreakdown">
+                <p>Select month and year to view salary details</p>
+            </div>
+
+            <div class="salary-actions" id="salaryActions" style="display:none;">
+                <button onclick="generateSalarySlip()" class="btn-download">Download Salary Slip (PDF)</button>
+            </div>
+        </div>
+
+        <!-- Leave Request Section -->
+        <div id="leave-section" class="section">
+            <h1>Leave Requests</h1>
+            
+            <div class="leave-form">
+                <h3>Apply for Leave</h3>
+                <form onsubmit="submitLeaveRequest(event)">
+                    <label>Leave Type:</label>
+                    <select id="leaveType" required>
+                        <option value="sick">Sick Leave</option>
+                        <option value="casual">Casual Leave</option>
+                        <option value="vacation">Vacation</option>
+                        <option value="emergency">Emergency</option>
+                    </select>
+                    
+                    <label>Start Date:</label>
+                    <input type="date" id="startDate" required>
+                    
+                    <label>End Date:</label>
+                    <input type="date" id="endDate" required>
+                    
+                    <label>Reason:</label>
+                    <textarea id="leaveReason" rows="3" required></textarea>
+                    
+                    <button type="submit" class="btn-primary">Submit Request</button>
+                </form>
+            </div>
+
+            <div class="leave-history">
+                <h3>My Leave Requests</h3>
+                <table id="leaveTable">
+                    <thead>
+                        <tr>
+                            <th>Type</th>
+                            <th>Start Date</th>
+                            <th>End Date</th>
+                            <th>Reason</th>
+                            <th>Status</th>
+                            <th>Admin Comment</th>
+                        </tr>
+                    </thead>
+                    <tbody id="leaveBody">
+                        <tr>
+                            <td colspan="6" style="text-align:center;">Loading...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Right Panel -->
+    <div class="right-panel">
+
+        <div class="quick-actions">
+            <h3>Quick Actions</h3>
+            <button class="clock-in" onclick="startScan()">Clock In/Out</button>
+            <button class="leave" onclick="showSection('leave')">Request Leave</button>
+            <button class="payslip" onclick="showSection('salary')">View Salary</button>
+        </div>
+
+        <div class="recent">
+            <h3>Recent Activity</h3>
+            <div id="activityLog">
+                <div class="activity">No recent activity</div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="employee.js"></script>
+
+</body>
+</html>

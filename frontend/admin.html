@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Face Enrollment</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Admin Dashboard</h2>
+
+        <ul>
+            <li class="active" onclick="showAdminSection('enrollment')">Face Enrollment</li>
+            <li onclick="showAdminSection('leaves')">Leave Requests <span id="leaveCount" class="badge"></span></li>
+            <li>Payroll</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <div class="top-bar">
+            <input type="text" id="searchBox" placeholder="Search Employee ID / Name">
+            <div class="admin-info">
+                Admin | <a href="login.html">Logout</a>
+            </div>
+        </div>
+
+        <div class="content">
+
+            <!-- Employee List -->
+            <div class="employee-list" id="employeeList">
+                <h3>Select Employee</h3>
+                <p>Loading...</p>
+            </div>
+
+            <!-- Enrollment Section -->
+            <div class="enrollment" id="enrollmentSection">
+
+                <h2>Enroll Employee Face for Recognition</h2>
+
+                <p><strong>ID:</strong> <span id="empId">-</span></p>
+                <p><strong>Name:</strong> <span id="empName">-</span></p>
+                <p><strong>Department:</strong> <span id="empDept">-</span></p>
+
+                <p class="status">Face Status: <span id="faceStatus" class="not-enrolled">Not Enrolled</span></p>
+
+                <div class="camera-box">
+                    <video id="video" autoplay></video>
+                    <canvas id="canvas" style="display:none;"></canvas>
+                </div>
+
+                <div class="buttons">
+                    <button onclick="openCamera()">Open Camera</button>
+                    <button onclick="captureImage()">Capture</button>
+                    <button class="save" onclick="saveFaceData()">Save Face Data</button>
+                </div>
+
+                <div id="message"></div>
+
+            </div>
+
+            <!-- Leave Requests Section -->
+            <div class="leave-requests" id="leaveSection" style="display:none;">
+                <h2>Leave Requests Management</h2>
+                
+                <div class="leave-filters">
+                    <button onclick="filterLeaves('all')" class="filter-btn active">All</button>
+                    <button onclick="filterLeaves('pending')" class="filter-btn">Pending</button>
+                    <button onclick="filterLeaves('approved')" class="filter-btn">Approved</button>
+                    <button onclick="filterLeaves('rejected')" class="filter-btn">Rejected</button>
+                </div>
+
+                <table id="leaveRequestsTable">
+                    <thead>
+                        <tr>
+                            <th>Employee</th>
+                            <th>Type</th>
+                            <th>Start Date</th>
+                            <th>End Date</th>
+                            <th>Reason</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="leaveRequestsBody">
+                        <tr>
+                            <td colspan="7" style="text-align:center;">Loading...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

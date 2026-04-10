@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Face Recognition Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Face Recognition System</h1>
+        
+        <div class="tabs">
+            <button class="tab active" onclick="showTab('register')">Register</button>
+            <button class="tab" onclick="showTab('recognize')">Recognize</button>
+            <button class="tab" onclick="showTab('users')">Users</button>
+        </div>
+
+        <div id="register" class="tab-content active">
+            <h2>Register New Face</h2>
+            <video id="registerVideo" autoplay></video>
+            <canvas id="registerCanvas" style="display:none;"></canvas>
+            <form id="registerForm">
+                <input type="text" id="name" placeholder="Name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <button type="button" onclick="captureRegister()">Capture Photo</button>
+                <button type="submit">Register</button>
+            </form>
+            <div id="registerResult"></div>
+        </div>
+
+        <div id="recognize" class="tab-content">
+            <h2>Recognize Face</h2>
+            <video id="recognizeVideo" autoplay></video>
+            <canvas id="recognizeCanvas" style="display:none;"></canvas>
+            <button onclick="captureRecognize()">Capture & Recognize</button>
+            <div id="recognizeResult"></div>
+        </div>
+
+        <div id="users" class="tab-content">
+            <h2>Registered Users</h2>
+            <button onclick="loadUsers()">Refresh</button>
+            <div id="usersList"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

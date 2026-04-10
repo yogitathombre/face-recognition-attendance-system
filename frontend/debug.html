@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Face Detection Test</title>
+</head>
+<body>
+    <h1>Test Face Detection</h1>
+    <video id="video" autoplay width="400"></video>
+    <canvas id="canvas" style="display:none;"></canvas>
+    <br>
+    <button onclick="testDetection()">Test Detection</button>
+    <p id="result"></p>
+
+    <script>
+        let stream = null;
+
+        window.onload = function() {
+            navigator.mediaDevices.getUserMedia({ video: true })
+                .then(s => {
+                    stream = s;
+                    document.getElementById('video').srcObject = stream;
+                });
+        };
+
+        function testDetection() {
+            const video = document.getElementById('video');
+            const canvas = document.getElementById('canvas');
+            
+            canvas.width = video.videoWidth;
+            canvas.height = video.videoHeight;
+            canvas.getContext('2d').drawImage(video, 0, 0);
+            const image = canvas.toDataURL('image/jpeg');
+            
+            document.getElementById('result').textContent = 'Testing...';
+            
+            fetch('http://localhost:5000/recognize', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ image: image })
+            })
+            .then(response => response.json())
+            .then(data => {
+                document.getElementById('result').textContent = JSON.stringify(data, null, 2);
+            })
+            .catch(error => {
+                document.getElementById('result').textContent = 'Error: ' + error.message;
+            });
+        }
+    </script>
+</body>
+</html>
